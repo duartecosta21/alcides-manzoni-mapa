@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex,nofollow">
+<meta name="color-scheme" content="light only">
+<title>Alcides Manzoni | Mapa do projeto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Figtree:wght@400;500;600;700&family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topo">
+  <div class="w">
+    <p class="sobre sobe">Mapa do projeto</p>
+    <h1 class="sobe" style="--d:.06s">Alcides Manzoni</h1>
+    <p class="lead sobe" style="--d:.12s">Aulas particulares online. O que a gente decide e o que a gente constrói, fase por fase.</p>
+    <div class="meta sobe" style="--d:.18s">
+      <span class="pill"><b>Próxima reunião</b> quinta, 10/12, às 10h</span>
+      <span class="pill claro">Atualizado em 09/12/2026</span>
+    </div>
+    <nav class="trilha" id="trilha" aria-label="Fases e etapas"></nav>
+    <div class="legenda" id="legenda"></div>
+  </div>
+</header>
+
+<main class="w">
+  <section class="semana" id="semana">
+    <h2>Esta semana</h2>
+    <div class="duas">
+      <div class="cartao rev">
+        <h3>Com o Alcides <span class="ate">até quinta, 10/12</span></h3>
+        <ul class="lista" id="sem-alcides"></ul>
+      </div>
+      <div class="cartao rev">
+        <h3>Com a gente</h3>
+        <ul class="lista" id="sem-nos"></ul>
+      </div>
+    </div>
+  </section>
+
+  <div id="fases"></div>
+</main>
+
+<footer class="rodape"><div class="w">Página de acompanhamento do projeto. O conteúdo muda a cada reunião.</div></footer>
+
+<template id="tpl-marca">
+  <div class="marca" id="marca">
+    <p class="intro">Quatro jeitos de desenhar o nome e quatro famílias de cor. Clica nos botões pra combinar. O que for escolhido aqui vira o conjunto completo da marca (versões da logo, cores, letras, avatar, modelo de relatório e de apresentação).</p>
+    <div class="ctl" id="ctl">
+      <div class="grp"><span class="rot">Logo</span><div class="bts" id="bt-logo"></div></div>
+      <div class="grp"><span class="rot">Cores</span><div class="bts" id="bt-pal"></div></div>
+    </div>
+    <div class="porque">
+      <p id="pq-logo"></p>
+      <p id="pq-pal"></p>
+    </div>
+    <div class="palco" id="palco">
+      <div class="pc folha">
+        <div class="principal"><span class="lg" data-lg="logo"></span></div>
+        <div class="tres">
+          <div class="neg"><span class="lg" data-lg="logo"></span></div>
+          <div class="av"><span class="bola"><span class="lg" data-lg="simbolo"></span></span></div>
+          <div class="ac"><span class="lg" data-lg="simbolo"></span></div>
+        </div>
+        <div class="amostras" id="amostras"></div>
+      </div>
+
+      <div class="pc insta">
+        <p class="tag">Perfil do Instagram</p>
+        <div class="perfil">
+          <span class="bola"><span class="lg" data-lg="simbolo"></span></span>
+          <div class="quem"><p class="nome">Alcides Manzoni</p><p class="cat">Educação</p></div>
+        </div>
+        <p class="bio" id="bio"></p>
+        <div class="fix">
+          <div class="post p1"><span class="pin"></span><p id="fx1"></p><span class="lg" data-lg="simbolo"></span></div>
+          <div class="post p2"><span class="pin"></span><p id="fx2"></p><span class="lg" data-lg="simbolo"></span></div>
+          <div class="post p3"><span class="pin"></span><p id="fx3"></p><span class="lg" data-lg="simbolo"></span></div>
+        </div>
+      </div>
+
+      <div class="pc relat">
+        <p class="tag">Relatório para os pais</p>
+        <div class="papel">
+          <div class="cab"><span class="lg" data-lg="logo"></span><span class="dt">Encontro 4</span></div>
+          <h4>Relatório do encontro</h4>
+          <dl>
+            <dt>O que estudamos</dt><dd>Urbanização brasileira, a partir de uma notícia da semana sobre enchentes.</dd>
+            <dt>Como ele foi</dt><dd>Chegou sem ter lido o texto. Lemos juntos e, na segunda tentativa, ele explicou o argumento com as próprias palavras.</dd>
+            <dt>Tarefa até quinta</dt><dd>Um parágrafo respondendo à pergunta da aula, escrito sem consultar IA.</dd>
+          </dl>
+          <div class="ass"><span class="lg" data-lg="simbolo"></span></div>
+        </div>
+      </div>
+
+      <div class="pc capa">
+        <p class="tag">Capa da apresentação aos pais</p>
+        <div class="slide">
+          <span class="lg" data-lg="logo"></span>
+          <p class="tit">Tutoria de humanas para o ensino médio</p>
+          <p class="subt">Como funciona, encontro a encontro</p>
+        </div>
+      </div>
+    </div>
+
+    <h4 class="h-grade">As 16 combinações de uma vez</h4>
+    <div class="grade" id="grade"></div>
+
+    <h4 class="h-grade">O que o conjunto final da marca entrega</h4>
+    <ul class="kit">
+      <li><b>Plataforma de marca</b> essência, posicionamento, público, tom de voz (o que fala e o que evita), frases e manifesto</li>
+      <li><b>Logo em todas as versões</b> principal, compacta e símbolo, em cor, branco e preto, em arquivo vetorial</li>
+      <li><b>Cores e letras</b> paleta com códigos e as duas famílias de letra, com exemplo de uso</li>
+      <li><b>Nomes</b> do método e dos dois programas (o de 90 dias e o anual)</li>
+      <li><b>Peças do dia a dia</b> avatar do perfil, modelo dos posts fixados, modelo do relatório aos pais e da apresentação</li>
+      <li><b>Guia de uso</b> em uma página e em versão completa</li>
+    </ul>
+  </div>
+</template>
+
+<script src="dados.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
