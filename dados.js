@@ -12,7 +12,7 @@ var SEMANA={
     {s:"pronto",t:"Pesquisa de mercado em seis frentes",d:"Apresentada em 08/12."},
     {s:"proposta",t:"Perfis de pais e quem não é cliente",d:"Na etapa 2, pra validar na quinta."},
     {s:"proposta",t:"Frase de posicionamento e diferencial",d:"Na etapa 3, primeira versão."},
-    {s:"proposta",t:"Marca e logo",d:"Quatro logos e quatro famílias de cor pra escolher, na etapa 3."}
+    {s:"proposta",t:"Marca e logo",d:"Onze logos (nome, selo e símbolo) e quatro famílias de cor pra escolher, na etapa 3."}
   ]
 };
 
@@ -87,14 +87,28 @@ var FASES=[
 ];
 
 var LOGOS=[
- {id:1,nome:"Editorial",fonte:"serif",rl:4716/836,rs:1664/900,
+ {id:1,g:"Nome",arq:"1-editorial",nome:"Editorial",fonte:"serif",rl:4716/836,rs:1664/900,
   pq:"<b>Editorial.</b> O nome em letra de livro, sem símbolo. A marca é o próprio nome, como nas editoras e nos professores que ele admira. Passa leitura e rigor. Nenhum dos concorrentes levantados usa letra com serifa."},
- {id:2,nome:"Selo",fonte:"serif",rl:4576/1792,rs:1388/1416,
-  pq:"<b>Selo.</b> As iniciais num selo de biblioteca, daqueles que marcam os livros de quem estuda. Carrega tradição e o nome do avô. O selo sozinho funciona bem no avatar e no pé do relatório."},
- {id:3,nome:"Norte",fonte:"sans",rl:4708/1340,rs:1268/1568,
-  pq:"<b>Norte.</b> Uma agulha de bússola que também é a letra A. Vem da Geografia e da ideia de que o tutor dá o norte. É a mais moderna das quatro e a que mais se parece com marca de empresa."},
- {id:4,nome:"Assinatura",fonte:"serif",rl:4980/1180,rs:1428/876,
-  pq:"<b>Assinatura.</b> O nome assinado à caneta, como no fim de um relatório. É a mais pessoal. Lembra que o pai contrata uma pessoa, e não uma escola."}
+ {id:2,g:"Nome",arq:"4-assinatura",nome:"Assinatura",fonte:"serif",rl:4980/1180,rs:1428/876,
+  pq:"<b>Assinatura.</b> O nome assinado à caneta, como no fim de um relatório. É a mais pessoal. Lembra que o pai contrata uma pessoa, e não uma escola."},
+ {id:3,g:"Selo",arq:"10-selo-limpo",nome:"Selo limpo",fonte:"serif",rl:4788/2044,rs:1680/1716,
+  pq:"<b>Selo limpo.</b> As iniciais lado a lado, inteiras, dentro de dois anéis, como o selo que marca os livros de uma biblioteca. É o mais simples dos três e o que melhor aguenta tamanho pequeno."},
+ {id:4,g:"Selo",arq:"11-selo-ponto",nome:"Selo com ponto",fonte:"serif",rl:4492/1716,rs:1576/1568,
+  pq:"<b>Selo com ponto.</b> As iniciais separadas por um losango, com borda de pontos como carimbo. É o mais leve dos três."},
+ {id:5,g:"Selo",arq:"12-selo-nome",nome:"Selo com nome",fonte:"serif",rl:2924/2988,rs:1392/1440,
+  pq:"<b>Selo com nome.</b> O nome escrito no anel e as iniciais unidas no centro. Funciona sozinho como carimbo no relatório. Pede tamanho maior pra dar leitura."},
+ {id:6,g:"Símbolo",arq:"3-norte",nome:"Norte",fonte:"sans",rl:4708/1340,rs:1268/1568,
+  pq:"<b>Norte.</b> Uma agulha de bússola que também é a letra A. Vem da Geografia e da ideia de que o tutor dá o norte."},
+ {id:7,g:"Símbolo",arq:"5-meridiano",nome:"Meridiano",fonte:"sans",rl:4700/924,rs:816/836,
+  pq:"<b>Meridiano.</b> Um globo de três linhas que desenham a letra A. Geografia e inicial no mesmo traço. É o mais simples de reproduzir."},
+ {id:8,g:"Símbolo",arq:"8-estrela",nome:"Estrela",fonte:"sans",rl:4800/1572,rs:1128/1652,
+  pq:"<b>Estrela.</b> A estrela que marca o norte nos mapas antigos. A mesma ideia do Norte, com desenho mais clássico."},
+ {id:9,g:"Símbolo",arq:"7-relevo",nome:"Relevo",fonte:"sans",rl:4860/824,rs:1576/872,
+  pq:"<b>Relevo.</b> As iniciais A e M numa linha só, como o perfil de uma serra no mapa. É o mais jovem e o único que dispensa círculo."},
+ {id:10,g:"Símbolo",arq:"9-curvas",nome:"Curvas de nível",fonte:"sans",rl:4772/1184,rs:1236/1188,
+  pq:"<b>Curvas de nível.</b> As linhas de um mapa de relevo, uma dentro da outra. É a ideia dele de que o conhecimento se constrói em camadas. O mais abstrato."},
+ {id:11,g:"Símbolo",arq:"6-pergunta",nome:"Pergunta",fonte:"sans",rl:4756/1204,rs:984/1160,
+  pq:"<b>Pergunta.</b> Um balão de fala com um ponto de interrogação. A aula dele começa por uma pergunta. É o que mais explica o método e o mais distante da Geografia."}
 ];
 var PALETAS=[
  {id:1,nome:"Tinta e caneta vermelha",bg:"#F5F2EA",cor:"#17233F",ac:"#C2362B",sv:"#E2DED2",tx:"#1B2233",
