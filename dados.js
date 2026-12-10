@@ -13,7 +13,7 @@ var SEMANA={
   ],
   nos:[
     {s:"pronto",t:"Público-alvo, perfis de pais e quem não é cliente",d:"Validados na reunião de 10/12."},
-    {s:"obra",t:"Logo",d:"A cor ficou definida em 10/12, vinho e pedra. Saem os desenhos que prendem à Geografia e entram opções novas, com cara de formação ampla em humanas."},
+    {s:"obra",t:"Logo",d:"A cor ficou definida em 10/12, vinho e pedra. Ficaram os dois selos com as iniciais e entram opções novas, com cara de formação ampla em humanas."},
     {s:"fazer",t:"Leitura da metodologia e versão para os pais",d:"Assim que o documento chegar no grupo. O texto vira uma explicação que um pai entende em poucos minutos."},
     {s:"fazer",t:"História em um parágrafo",d:"Sai do relato da trajetória apresentado em 10/12."},
     {s:"fazer",t:"Primeira versão do produto",d:"Sai da metodologia e da jornada do aluno. Programa, formato, duração, encontros e preço."},
@@ -50,7 +50,7 @@ var FASES=[
    html:'<div class="duas-col"><div><b>Já existe</b><ul><li>Doutorado em Geografia, concluído em 2016</li><li>17 anos de sala de aula, cerca de 7 deles no ensino superior</li><li>19 disciplinas de humanas no curso de Relações Internacionais, de Antropologia Cultural a Política Externa</li><li>Orientação de trabalhos de conclusão de curso</li></ul></div><div><b>Falta</b><ul><li>Números fechados de alunos, matérias e anos em cada instituição (com o Alcides, até 15/12)</li><li>Depoimentos de ex-alunos (pedidos a partir de 10/12, por áudio)</li><li>Palestras e trabalhos da trajetória</li></ul></div></div>'},
   {s:"obra",t:"Tom e limites (como ele fala e o que ele não faz)",
    html:'<div class="duas-col"><div><b>Como ele fala</b><ul><li>Em diálogo. Começa por uma notícia e uma pergunta e aprofunda depois</li><li>Com rigor, sem gracinha e sem palavra difícil de pedagogia</li><li>Diz o que pensa e mostra o outro lado</li></ul></div><div><b>O que ele não faz</b><ul><li>Não faz o dever pelo aluno</li><li>Não promete nota nem aprovação</li><li>Não prepara para vestibular específico</li></ul></div></div>'},
-  {s:"obra",t:"Marca e logo",nota:"A cor ficou definida em 10/12, vinho e pedra. No logo, saem os desenhos que prendem à Geografia e entram opções novas, com cara de formação ampla em humanas. Falta também a segunda opinião que o Alcides vai pedir.",marca:true}
+  {s:"obra",t:"Marca e logo",nota:"Em refinamento desde a reunião de 10/12. Falta a segunda opinião que o Alcides vai pedir.",marca:true}
  ]},
  {n:4,t:"Produto",d:"O que o Alcides vende.",ent:[
   {s:"pronto",t:"Pesquisa de preço de aula particular",nota:"Hora avulsa de humanas entre R$ 40 e R$ 50. Programa com acompanhamento aos pais perto de R$ 160 por hora efetiva. Detalhe na pesquisa da etapa 1."},
@@ -92,28 +92,10 @@ var FASES=[
 ];
 
 var LOGOS=[
- {id:1,g:"Nome",arq:"1-editorial",nome:"Editorial",fonte:"serif",rl:4716/836,rs:1664/900,
-  pq:"<b>Editorial.</b> O nome em letra de livro, sem símbolo. A marca é o próprio nome, como nas editoras e nos professores que ele admira. Passa leitura e rigor. Nenhum dos concorrentes levantados usa letra com serifa."},
- {id:2,g:"Nome",arq:"4-assinatura",nome:"Assinatura",fonte:"serif",rl:4980/1180,rs:1428/876,
-  pq:"<b>Assinatura.</b> O nome assinado à caneta, como no fim de um relatório. É a mais pessoal. Lembra que o pai contrata uma pessoa, e não uma escola."},
- {id:3,g:"Selo",arq:"10-selo-limpo",nome:"Selo limpo",fonte:"serif",rl:4788/2044,rs:1680/1716,
-  pq:"<b>Selo limpo.</b> As iniciais lado a lado, inteiras, dentro de dois anéis, como o selo que marca os livros de uma biblioteca. É o mais simples dos três e o que melhor aguenta tamanho pequeno."},
- {id:4,g:"Selo",arq:"11-selo-ponto",nome:"Selo com ponto",fonte:"serif",rl:4492/1716,rs:1576/1568,
-  pq:"<b>Selo com ponto.</b> As iniciais separadas por um losango, com borda de pontos como carimbo. É o mais leve dos três."},
- {id:5,g:"Selo",arq:"12-selo-nome",nome:"Selo com nome",fonte:"serif",rl:2924/2988,rs:1392/1440,
-  pq:"<b>Selo com nome.</b> O nome escrito no anel e as iniciais unidas no centro. Funciona sozinho como carimbo no relatório. Pede tamanho maior pra dar leitura."},
- {id:6,g:"Símbolo",arq:"3-norte",nome:"Norte",fonte:"sans",rl:4708/1340,rs:1268/1568,
-  pq:"<b>Norte.</b> Uma agulha de bússola que também é a letra A. Vem da Geografia e da ideia de que o tutor dá o norte."},
- {id:7,g:"Símbolo",arq:"5-meridiano",nome:"Meridiano",fonte:"sans",rl:4700/924,rs:816/836,
-  pq:"<b>Meridiano.</b> Um globo de três linhas que desenham a letra A. Geografia e inicial no mesmo traço. É o mais simples de reproduzir."},
- {id:8,g:"Símbolo",arq:"8-estrela",nome:"Estrela",fonte:"sans",rl:4800/1572,rs:1128/1652,
-  pq:"<b>Estrela.</b> A estrela que marca o norte nos mapas antigos. A mesma ideia do Norte, com desenho mais clássico."},
- {id:9,g:"Símbolo",arq:"7-relevo",nome:"Relevo",fonte:"sans",rl:4860/824,rs:1576/872,
-  pq:"<b>Relevo.</b> As iniciais A e M numa linha só, como o perfil de uma serra no mapa. É o mais jovem e o único que dispensa círculo."},
- {id:10,g:"Símbolo",arq:"9-curvas",nome:"Curvas de nível",fonte:"sans",rl:4772/1184,rs:1236/1188,
-  pq:"<b>Curvas de nível.</b> As linhas de um mapa de relevo, uma dentro da outra. É a ideia dele de que o conhecimento se constrói em camadas. O mais abstrato."},
- {id:11,g:"Símbolo",arq:"6-pergunta",nome:"Pergunta",fonte:"sans",rl:4756/1204,rs:984/1160,
-  pq:"<b>Pergunta.</b> Um balão de fala com um ponto de interrogação. A aula dele começa por uma pergunta. É o que mais explica o método e o mais distante da Geografia."}
+ {id:1,g:"Selo",arq:"11-selo-ponto",nome:"Selo com ponto",fonte:"serif",rl:4492/1716,rs:1576/1568,
+  pq:"<b>Selo com ponto.</b> As iniciais separadas por um losango, com borda de pontos como carimbo. É o mais leve dos dois."},
+ {id:2,g:"Selo",arq:"12-selo-nome",nome:"Selo com nome",fonte:"serif",rl:2924/2988,rs:1392/1440,
+  pq:"<b>Selo com nome.</b> O nome escrito no anel e as iniciais unidas no centro. Funciona sozinho como carimbo no relatório. Pede tamanho maior pra dar leitura."}
 ];
 var PALETAS=[
  {id:1,nome:"Tinta e caneta vermelha",bg:"#F5F2EA",cor:"#17233F",ac:"#C2362B",sv:"#E2DED2",tx:"#1B2233",
