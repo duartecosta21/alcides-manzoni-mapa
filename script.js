@@ -61,6 +61,8 @@
 
   /* marca */
   var alvo=$('[data-marca]');
+  /* logos marcados com previa só aparecem com ?previa no endereço, até o Thiago aprovar */
+  if(!/[?&]previa/.test(location.search))LOGOS=LOGOS.filter(function(L){return !L.previa;});
   if(alvo){
     alvo.appendChild($('#tpl-marca').content.cloneNode(true));
     var est={logo:1,pal:3};

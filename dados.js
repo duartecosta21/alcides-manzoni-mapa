@@ -92,10 +92,22 @@ var FASES=[
 ];
 
 var LOGOS=[
- {id:1,g:"Selo",arq:"11-selo-ponto",nome:"Selo com ponto",fonte:"serif",rl:4492/1716,rs:1576/1568,
+ {id:1,g:"Selos que ficaram",arq:"11-selo-ponto",nome:"Selo com ponto",fonte:"serif",rl:4492/1716,rs:1576/1568,
   pq:"<b>Selo com ponto.</b> As iniciais separadas por um losango, com borda de pontos como carimbo. É o mais leve dos dois."},
- {id:2,g:"Selo",arq:"12-selo-nome",nome:"Selo com nome",fonte:"serif",rl:2924/2988,rs:1392/1440,
-  pq:"<b>Selo com nome.</b> O nome escrito no anel e as iniciais unidas no centro. Funciona sozinho como carimbo no relatório. Pede tamanho maior pra dar leitura."}
+ {id:2,g:"Selos que ficaram",arq:"12-selo-nome",nome:"Selo com nome",fonte:"serif",rl:2924/2988,rs:1392/1440,
+  pq:"<b>Selo com nome.</b> O nome escrito no anel e as iniciais unidas no centro. Funciona sozinho como carimbo no relatório. Pede tamanho maior pra dar leitura."},
+ {id:3,g:"Selos novos",arq:"13-selo-louros",nome:"Selo com louros",fonte:"serif",previa:true,rl:4304/1716,rs:1428/1444,
+  pq:"<b>Selo com louros.</b> As iniciais dentro de uma coroa de louros, o símbolo clássico das humanidades. É o mais solene."},
+ {id:4,g:"Selos novos",arq:"14-selo-duplo",nome:"Selo duplo",fonte:"serif",previa:true,rl:4284/1700,rs:1296/1316,
+  pq:"<b>Selo duplo.</b> As iniciais em dois anéis, com uma fileira de pontos entre eles. É o selo com ponto com mais acabamento, como carimbo de biblioteca."},
+ {id:5,g:"Símbolos de humanas",arq:"15-selo-coluna",nome:"Coluna",fonte:"serif",previa:true,rl:4308/1748,rs:1260/1292,
+  pq:"<b>Coluna.</b> Uma coluna grega dentro do selo. Fala de História, Filosofia e formação clássica, sem prender a uma matéria só."},
+ {id:6,g:"Símbolos de humanas",arq:"16-selo-pena",nome:"Pena",fonte:"serif",previa:true,rl:4288/1556,rs:1288/1324,
+  pq:"<b>Pena.</b> Uma pena de escrever dentro do selo. Lembra que o aluno aprende a escrever a própria resposta, com argumento."},
+ {id:7,g:"Símbolos de humanas",arq:"17-selo-livro",nome:"Livro",fonte:"serif",previa:true,rl:4172/1628,rs:1284/1328,
+  pq:"<b>Livro.</b> Um livro aberto com a inicial A. É o mais direto sobre estudo e leitura, e também o desenho mais comum entre escolas e cursos."},
+ {id:8,g:"Internacional",arq:"18-selo-globo",nome:"Globo",fonte:"serif",previa:true,rl:4296/1628,rs:1356/1372,
+  pq:"<b>Globo.</b> Um globo de linhas abraçado por ramos de louro, como um emblema de diplomacia. É o que traz o lado de Relações Internacionais."}
 ];
 var PALETAS=[
  {id:1,nome:"Tinta e caneta vermelha",bg:"#F5F2EA",cor:"#17233F",ac:"#C2362B",sv:"#E2DED2",tx:"#1B2233",
