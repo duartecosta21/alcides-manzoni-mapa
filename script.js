@@ -63,10 +63,10 @@
   var alvo=$('[data-marca]');
   if(alvo){
     alvo.appendChild($('#tpl-marca').content.cloneNode(true));
-    var est={logo:1,pal:1};
-    try{var sv=JSON.parse(localStorage.getItem('am-marca-r2')||'null');if(sv&&sv.logo&&sv.pal)est=sv;}catch(e){}
+    var est={logo:1,pal:3};
+    try{var sv=JSON.parse(localStorage.getItem('am-marca-r3')||'null');if(sv&&sv.logo&&sv.pal)est=sv;}catch(e){}
     var q=/[#&]logo=(\d+)&cor=(\d)/.exec(location.hash);if(q){est.logo=+q[1];est.pal=+q[2];}
-    if(!LOGOS[est.logo-1])est.logo=1;if(!PALETAS[est.pal-1])est.pal=1;
+    if(!LOGOS[est.logo-1])est.logo=1;if(!PALETAS[est.pal-1])est.pal=3;
     var palco=$('#palco');
     var reduz=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
     function poeLogo(el,L,tipo){
@@ -93,7 +93,7 @@
       document.querySelectorAll('#bt-pal button').forEach(function(b){b.classList.toggle('on',+b.dataset.p===est.pal);});
       try{history.replaceState(null,'','#logo='+est.logo+'&cor='+est.pal);}catch(e){}
       grade();
-      try{localStorage.setItem('am-marca-r2',JSON.stringify(est));}catch(e){}
+      try{localStorage.setItem('am-marca-r3',JSON.stringify(est));}catch(e){}
     }
     function troca(k,v,rola){
       if(est[k]===v&&!rola)return;
