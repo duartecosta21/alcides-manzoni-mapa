@@ -104,8 +104,6 @@ var LOGOS=[
   pq:"<b>Coluna.</b> Uma coluna grega dentro do selo. Fala de História, Filosofia e formação clássica, sem prender a uma matéria só."},
  {id:6,g:"Símbolos de humanas",arq:"16-selo-pena",nome:"Pena",fonte:"serif",previa:true,rl:4288/1556,rs:1288/1324,
   pq:"<b>Pena.</b> Uma pena de escrever dentro do selo. Lembra que o aluno aprende a escrever a própria resposta, com argumento."},
- {id:7,g:"Símbolos de humanas",arq:"17-selo-livro",nome:"Livro",fonte:"serif",previa:true,rl:4172/1628,rs:1284/1328,
-  pq:"<b>Livro.</b> Um livro aberto com a inicial A. É o mais direto sobre estudo e leitura, e também o desenho mais comum entre escolas e cursos."},
  {id:8,g:"Internacional",arq:"18-selo-globo",nome:"Globo",fonte:"serif",previa:true,rl:4296/1628,rs:1356/1372,
   pq:"<b>Globo.</b> Um globo de linhas abraçado por ramos de louro, como um emblema de diplomacia. É o que traz o lado de Relações Internacionais."}
 ];
