@@ -3,19 +3,19 @@ var ROTULO={pronto:"Pronto",proposta:"Proposta pra validar",obra:"Em construçã
 
 var SEMANA={
   alcides:[
-    {s:"dele",t:"Números da trajetória",d:"Quantos alunos já passaram pelas aulas, quantas matérias e quantos anos em cada instituição. É a linha de autoridade do perfil. Até terça, 15/12."},
-    {s:"dele",t:"Jornada do aluno, contada em ordem",d:"Primeira reunião com os pais e o aluno, plano de estudos, apresentação do plano e por onde a família acompanha. Entra no documento da metodologia."},
-    {s:"dele",t:"Versão final da metodologia",d:"Com as ferramentas (pasta no Google Drive e grupo de WhatsApp com os pais) e quantos encontros por semana com o aluno."},
+    {s:"pronto",t:"Números da trajetória",d:"Chegaram em 16/12 no relato da trajetória. Pouco mais de 18 anos de sala de aula, cerca de 1.200 alunos, 23 disciplinas em sete anos e meio no ensino superior."},
+    {s:"pronto",t:"Jornada do aluno, contada em ordem",d:"Chegou em 16/12, em oito etapas, do primeiro contato com os pais ao relatório. "+"Primeira reunião com os pais e o aluno, plano de estudos, apresentação do plano e por onde a família acompanha. Entra no documento da metodologia."},
+    {s:"pronto",t:"Versão final da metodologia",d:"Chegou em 16/12, em dois documentos, o relato com a metodologia e o projeto detalhado da tutoria. "+"Com as ferramentas (pasta no Google Drive e grupo de WhatsApp com os pais) e quantos encontros por semana com o aluno."},
     {s:"dele",t:"Depoimentos de ex-alunos",d:"Pedidos a partir de 10/12, por áudio, com as 4 perguntas do roteiro. Vale o que chegar até quinta, 17/12."},
     {s:"dele",t:"Perfil profissional no Instagram",d:"O nome alcides.manzoni está livre. Criar a conta já garante o endereço."},
     {s:"dele",t:"Seguir e curtir perfis de professores e de aula particular",d:"No perfil novo, pra ver o que o Instagram mostra a quem procura esse serviço. O que chamar atenção vai pro grupo."}
   ],
   nos:[
     {s:"pronto",t:"Público-alvo, perfis de pais e quem não é cliente",d:"Validados na reunião de 10/12."},
-    {s:"pronto",t:"Logo",d:"Escolhido em 17/12, o selo com o nome no anel e as iniciais no centro, na cor vinho e pedra."},
+    {s:"pronto",t:"Logo",d:"Escolhido em 16/12, o selo com o nome no anel e as iniciais no centro, na cor vinho e pedra."},
     {s:"obra",t:"Conjunto completo da marca",d:"Versões do logo, cores, letras, avatar e modelos de relatório e de apresentação, a partir do selo escolhido."},
-    {s:"fazer",t:"Leitura da metodologia e versão para os pais",d:"Assim que o documento chegar no grupo. O texto vira uma explicação que um pai entende em poucos minutos."},
-    {s:"fazer",t:"História em um parágrafo",d:"Sai do relato da trajetória apresentado em 10/12."},
+    {s:"obra",t:"Leitura da metodologia e versão para os pais",d:"Os dois documentos foram lidos em 17/12. O texto vira uma explicação que um pai entende em poucos minutos."},
+    {s:"obra",t:"História em um parágrafo",d:"Sai do relato da trajetória enviado em 16/12."},
     {s:"fazer",t:"Primeira versão do produto",d:"Sai da metodologia e da jornada do aluno. Programa, formato, duração, encontros e preço."},
     {s:"fazer",t:"Slides de apresentação do produto",d:"Pra próxima reunião, na quinta ou na sexta, 17 ou 18/12."}
   ]
@@ -50,7 +50,7 @@ var FASES=[
    html:'<div class="duas-col"><div><b>Já existe</b><ul><li>Doutorado em Geografia, concluído em 2016</li><li>17 anos de sala de aula, cerca de 7 deles no ensino superior</li><li>19 disciplinas de humanas no curso de Relações Internacionais, de Antropologia Cultural a Política Externa</li><li>Orientação de trabalhos de conclusão de curso</li></ul></div><div><b>Falta</b><ul><li>Números fechados de alunos, matérias e anos em cada instituição (com o Alcides, até 15/12)</li><li>Depoimentos de ex-alunos (pedidos a partir de 10/12, por áudio)</li><li>Palestras e trabalhos da trajetória</li></ul></div></div>'},
   {s:"obra",t:"Tom e limites (como ele fala e o que ele não faz)",
    html:'<div class="duas-col"><div><b>Como ele fala</b><ul><li>Em diálogo. Começa por uma notícia e uma pergunta e aprofunda depois</li><li>Com rigor, sem gracinha e sem palavra difícil de pedagogia</li><li>Diz o que pensa e mostra o outro lado</li></ul></div><div><b>O que ele não faz</b><ul><li>Não faz o dever pelo aluno</li><li>Não promete nota nem aprovação</li><li>Não prepara para vestibular específico</li></ul></div></div>'},
-  {s:"obra",t:"Marca e logo",nota:"Logo escolhido em 17/12. Agora sai o conjunto completo da marca.",marca:true}
+  {s:"obra",t:"Marca e logo",nota:"Logo escolhido em 16/12. Agora sai o conjunto completo da marca.",marca:true}
  ]},
  {n:4,t:"Produto",d:"O que o Alcides vende.",ent:[
   {s:"pronto",t:"Pesquisa de preço de aula particular",nota:"Hora avulsa de humanas entre R$ 40 e R$ 50. Programa com acompanhamento aos pais perto de R$ 160 por hora efetiva. Detalhe na pesquisa da etapa 1."},
@@ -93,7 +93,7 @@ var FASES=[
 
 var LOGOS=[
  {id:2,g:"Logo escolhido",arq:"12-selo-nome",nome:"Selo com nome",fonte:"serif",rl:2924/2988,rs:1392/1440,
-  pq:"<b>Selo com nome, o escolhido em 17/12.</b> O nome escrito no anel e as iniciais unidas no centro. Funciona sozinho como carimbo no relatório. Pede tamanho maior pra dar leitura."}
+  pq:"<b>Selo com nome, o escolhido em 16/12.</b> O nome escrito no anel e as iniciais unidas no centro. Funciona sozinho como carimbo no relatório. Pede tamanho maior pra dar leitura."}
 ];
 var PALETAS=[
  {id:1,nome:"Tinta e caneta vermelha",bg:"#F5F2EA",cor:"#17233F",ac:"#C2362B",sv:"#E2DED2",tx:"#1B2233",
