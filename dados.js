@@ -92,7 +92,7 @@ var FASES=[
 ];
 
 var LOGOS=[
- {id:2,g:"Logo escolhido",arq:"12-selo-nome",nome:"Selo com nome",fonte:"serif",rl:2924/2988,rs:1392/1440,
+ {id:2,g:"Logo escolhido",arq:"12-selo-nome",nome:"Selo com nome",fonte:"serif",rl:3000/3066,rs:3000/3104,
   pq:"<b>Selo com nome, o escolhido em 16/12.</b> O nome escrito no anel e as iniciais unidas no centro. Funciona sozinho como carimbo no relatório. Pede tamanho maior pra dar leitura."}
 ];
 var PALETAS=[
