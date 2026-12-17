@@ -7,13 +7,13 @@ var SEMANA={
     {s:"dele",t:"Jornada do aluno, contada em ordem",d:"Primeira reunião com os pais e o aluno, plano de estudos, apresentação do plano e por onde a família acompanha. Entra no documento da metodologia."},
     {s:"dele",t:"Versão final da metodologia",d:"Com as ferramentas (pasta no Google Drive e grupo de WhatsApp com os pais) e quantos encontros por semana com o aluno."},
     {s:"dele",t:"Depoimentos de ex-alunos",d:"Pedidos a partir de 10/12, por áudio, com as 4 perguntas do roteiro. Vale o que chegar até quinta, 17/12."},
-    {s:"dele",t:"Segunda opinião sobre o logo e a cor",d:"Mostrar a parte de marca desta página, na etapa 3, e trazer a preferência."},
     {s:"dele",t:"Perfil profissional no Instagram",d:"O nome alcides.manzoni está livre. Criar a conta já garante o endereço."},
     {s:"dele",t:"Seguir e curtir perfis de professores e de aula particular",d:"No perfil novo, pra ver o que o Instagram mostra a quem procura esse serviço. O que chamar atenção vai pro grupo."}
   ],
   nos:[
     {s:"pronto",t:"Público-alvo, perfis de pais e quem não é cliente",d:"Validados na reunião de 10/12."},
-    {s:"obra",t:"Logo",d:"A cor ficou definida em 10/12, vinho e pedra. Além dos dois selos com as iniciais, entraram opções com símbolos de humanas e a pena com cinco escritas do nome."},
+    {s:"pronto",t:"Logo",d:"Escolhido em 17/12, o selo com o nome no anel e as iniciais no centro, na cor vinho e pedra."},
+    {s:"obra",t:"Conjunto completo da marca",d:"Versões do logo, cores, letras, avatar e modelos de relatório e de apresentação, a partir do selo escolhido."},
     {s:"fazer",t:"Leitura da metodologia e versão para os pais",d:"Assim que o documento chegar no grupo. O texto vira uma explicação que um pai entende em poucos minutos."},
     {s:"fazer",t:"História em um parágrafo",d:"Sai do relato da trajetória apresentado em 10/12."},
     {s:"fazer",t:"Primeira versão do produto",d:"Sai da metodologia e da jornada do aluno. Programa, formato, duração, encontros e preço."},
@@ -50,7 +50,7 @@ var FASES=[
    html:'<div class="duas-col"><div><b>Já existe</b><ul><li>Doutorado em Geografia, concluído em 2016</li><li>17 anos de sala de aula, cerca de 7 deles no ensino superior</li><li>19 disciplinas de humanas no curso de Relações Internacionais, de Antropologia Cultural a Política Externa</li><li>Orientação de trabalhos de conclusão de curso</li></ul></div><div><b>Falta</b><ul><li>Números fechados de alunos, matérias e anos em cada instituição (com o Alcides, até 15/12)</li><li>Depoimentos de ex-alunos (pedidos a partir de 10/12, por áudio)</li><li>Palestras e trabalhos da trajetória</li></ul></div></div>'},
   {s:"obra",t:"Tom e limites (como ele fala e o que ele não faz)",
    html:'<div class="duas-col"><div><b>Como ele fala</b><ul><li>Em diálogo. Começa por uma notícia e uma pergunta e aprofunda depois</li><li>Com rigor, sem gracinha e sem palavra difícil de pedagogia</li><li>Diz o que pensa e mostra o outro lado</li></ul></div><div><b>O que ele não faz</b><ul><li>Não faz o dever pelo aluno</li><li>Não promete nota nem aprovação</li><li>Não prepara para vestibular específico</li></ul></div></div>'},
-  {s:"obra",t:"Marca e logo",nota:"Em refinamento desde a reunião de 10/12. Falta a segunda opinião que o Alcides vai pedir.",marca:true}
+  {s:"obra",t:"Marca e logo",nota:"Logo escolhido em 17/12. Agora sai o conjunto completo da marca.",marca:true}
  ]},
  {n:4,t:"Produto",d:"O que o Alcides vende.",ent:[
   {s:"pronto",t:"Pesquisa de preço de aula particular",nota:"Hora avulsa de humanas entre R$ 40 e R$ 50. Programa com acompanhamento aos pais perto de R$ 160 por hora efetiva. Detalhe na pesquisa da etapa 1."},
@@ -92,30 +92,8 @@ var FASES=[
 ];
 
 var LOGOS=[
- {id:1,g:"Selos que ficaram",arq:"11-selo-ponto",nome:"Selo com ponto",fonte:"serif",rl:4492/1716,rs:1576/1568,
-  pq:"<b>Selo com ponto.</b> As iniciais separadas por um losango, com borda de pontos como carimbo. É o mais leve dos dois."},
- {id:2,g:"Selos que ficaram",arq:"12-selo-nome",nome:"Selo com nome",fonte:"serif",rl:2924/2988,rs:1392/1440,
-  pq:"<b>Selo com nome.</b> O nome escrito no anel e as iniciais unidas no centro. Funciona sozinho como carimbo no relatório. Pede tamanho maior pra dar leitura."},
- {id:3,g:"Selos novos",arq:"13-selo-louros",nome:"Selo com louros",fonte:"serif",rl:4304/1716,rs:1428/1444,
-  pq:"<b>Selo com louros.</b> As iniciais dentro de uma coroa de louros, o símbolo clássico das humanidades. É o mais solene."},
- {id:4,g:"Selos novos",arq:"14-selo-duplo",nome:"Selo duplo",fonte:"serif",rl:4284/1700,rs:1296/1316,
-  pq:"<b>Selo duplo.</b> As iniciais em dois anéis, com uma fileira de pontos entre eles. É o selo com ponto com mais acabamento, como carimbo de biblioteca."},
- {id:5,g:"Símbolos de humanas",arq:"15-selo-coluna",nome:"Coluna",fonte:"serif",rl:4308/1748,rs:1260/1292,
-  pq:"<b>Coluna.</b> Uma coluna grega dentro do selo. Fala de História, Filosofia e formação clássica, sem prender a uma matéria só."},
- {id:6,g:"Símbolos de humanas",arq:"19-pena-respiro",nome:"Pena",fonte:"serif",rl:4288/1560,rs:1292/1324,
-  pq:"<b>Pena.</b> Uma pena de escrever dentro do selo, agora menor e com folga até a borda. Lembra que o aluno aprende a escrever a própria resposta, com argumento."},
- {id:9,g:"Pena com escrita própria",arq:"20-pena-rosto",nome:"Página de rosto",fonte:"serif",rl:4248/1560,rs:1292/1324,
-  pq:"<b>Página de rosto.</b> Alcides em itálico de pena e Manzoni em maiúsculas espaçadas, como a primeira página de um livro antigo."},
- {id:10,g:"Pena com escrita própria",arq:"21-pena-assinatura",nome:"Assinatura",fonte:"serif",rl:4260/1560,rs:1300/1324,
-  pq:"<b>Assinatura.</b> O nome escrito à mão com pena, com o traço final que continua a tinta do selo. É a mais pessoal."},
- {id:11,g:"Pena com escrita própria",arq:"22-pena-romana",nome:"Romana",fonte:"serif",rl:4312/1556,rs:1292/1324,
-  pq:"<b>Romana.</b> Maiúsculas de inscrição em pedra, separadas por um filete. É a mais solene e a que melhor aguenta tamanho pequeno."},
- {id:12,g:"Pena com escrita própria",arq:"23-pena-arabesco",nome:"Arabesco",fonte:"serif",rl:4288/1556,rs:1296/1316,
-  pq:"<b>Arabesco.</b> Letra de livro com um traço fino que sai do A e passa por baixo do nome. Sóbria, com um detalhe próprio."},
- {id:13,g:"Pena com escrita própria",arq:"24-pena-exlibris",nome:"Ex-libris",fonte:"serif",rl:4288/1556,rs:1304/1324,
-  pq:"<b>Ex-libris.</b> Alcides pequeno em cima e Manzoni grande em itálico, como o carimbo que se põe no livro da própria biblioteca."},
- {id:8,g:"Internacional",arq:"18-selo-globo",nome:"Globo",fonte:"serif",rl:4296/1628,rs:1356/1372,
-  pq:"<b>Globo.</b> Um globo de linhas abraçado por ramos de louro, como um emblema de diplomacia. É o que traz o lado de Relações Internacionais."}
+ {id:2,g:"Logo escolhido",arq:"12-selo-nome",nome:"Selo com nome",fonte:"serif",rl:2924/2988,rs:1392/1440,
+  pq:"<b>Selo com nome, o escolhido em 17/12.</b> O nome escrito no anel e as iniciais unidas no centro. Funciona sozinho como carimbo no relatório. Pede tamanho maior pra dar leitura."}
 ];
 var PALETAS=[
  {id:1,nome:"Tinta e caneta vermelha",bg:"#F5F2EA",cor:"#17233F",ac:"#C2362B",sv:"#E2DED2",tx:"#1B2233",
