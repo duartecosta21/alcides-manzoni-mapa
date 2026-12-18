@@ -69,7 +69,7 @@
     try{var sv=JSON.parse(localStorage.getItem('am-marca-r4')||'null');if(sv&&sv.logo&&sv.pal)est=sv;}catch(e){}
     var q=/[#&]logo=(\d+)&cor=(\d)/.exec(location.hash);if(q){est.logo=+q[1];est.pal=+q[2];}
     function achaL(id){for(var k=0;k<LOGOS.length;k++)if(LOGOS[k].id===id)return LOGOS[k];return null;}
-    if(!achaL(est.logo))est.logo=LOGOS[0].id;if(!PALETAS[est.pal-1])est.pal=3;
+    if(!achaL(est.logo))est.logo=LOGOS[0].id;est.pal=PALETAS[0].id;
     var palco=$('#palco');
     var reduz=window.matchMedia&&window.matchMedia('(prefers-reduced-motion:reduce)').matches;
     function poeLogo(el,L,tipo){
@@ -80,13 +80,13 @@
     var grupos=[];LOGOS.forEach(function(L){if(grupos.indexOf(L.g)<0)grupos.push(L.g);});
     $('#bt-logo').innerHTML=grupos.map(function(g){return '<div class="grp"><span class="rot">'+g+'</span><div class="bts">'+LOGOS.filter(function(L){return L.g===g;}).map(function(L){return '<button type="button" data-l="'+L.id+'">'+L.nome+'</button>';}).join('')+'</div></div>';}).join('');
     $('#bt-pal').innerHTML=PALETAS.map(function(P){return '<button type="button" data-p="'+P.id+'"><span class="dots"><i style="background:'+P.cor+'"></i><i style="background:'+P.ac+'"></i><i style="background:'+P.bg+'"></i></span>'+P.nome+'</button>';}).join('');
-    function grade(){var P=PALETAS[est.pal-1];$('#grade').innerHTML=LOGOS.map(function(L){
+    function grade(){var P=PALETAS[0];$('#grade').innerHTML=LOGOS.map(function(L){
       return '<button type="button" data-l="'+L.id+'" data-p="'+P.id+'" class="'+(L.id===est.logo?'on':'')+'" style="background:'+P.cor+';color:'+P.bg+'" aria-label="Logo '+L.nome+'"><span class="lg" style="--u:url(assets/'+L.arq+'-logo.svg);--r:'+L.rl+'"></span><em>'+L.nome+'</em></button>';
     }).join('');}
     $('#bio').textContent=TEXTOS.bio;$('#fx1').textContent=TEXTOS.fx1;$('#fx2').textContent=TEXTOS.fx2;$('#fx3').textContent=TEXTOS.fx3;
 
     function pinta(){
-      var L=achaL(est.logo),P=PALETAS[est.pal-1];
+      var L=achaL(est.logo),P=PALETAS[0];
       palco.style.setProperty('--m-bg',P.bg);palco.style.setProperty('--m-cor',P.cor);palco.style.setProperty('--m-ac',P.ac);palco.style.setProperty('--m-sv',P.sv);palco.style.setProperty('--m-tx',P.tx);
       palco.style.setProperty('--m-ft',L.fonte==='sans'?"'Figtree',sans-serif":"'Newsreader',serif");
       palco.querySelectorAll('.lg').forEach(function(el){poeLogo(el,L,el.getAttribute('data-lg'));});

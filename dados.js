@@ -4,7 +4,7 @@ var ROTULO={pronto:"Pronto",proposta:"Proposta pra validar",obra:"Em construçã
 var SEMANA={
   alcides:[
     {s:"pronto",t:"Números da trajetória",d:"Chegaram em 16/12 no relato da trajetória. Pouco mais de 18 anos de sala de aula, cerca de 1.200 alunos, 23 disciplinas em sete anos e meio no ensino superior."},
-    {s:"pronto",t:"Jornada do aluno, contada em ordem",d:"Chegou em 16/12, em oito etapas, do primeiro contato com os pais ao relatório. "+"Primeira reunião com os pais e o aluno, plano de estudos, apresentação do plano e por onde a família acompanha. Entra no documento da metodologia."},
+    {s:"pronto",t:"Jornada do aluno, contada em ordem",d:"Chegou em 16/12, em oito etapas, do primeiro contato com os pais ao relatório. "+"Primeira reunião com os pais e o aluno, plano de estudos, apresentação do plano e por onde a família acompanha. Está na etapa 5 do mapa."},
     {s:"pronto",t:"Versão final da metodologia",d:"Chegou em 16/12, em dois documentos, o relato com a metodologia e o projeto detalhado da tutoria. "+"Com as ferramentas (pasta no Google Drive e grupo de WhatsApp com os pais) e quantos encontros por semana com o aluno."},
     {s:"dele",t:"Depoimentos de ex-alunos",d:"Pedidos a partir de 10/12, por áudio, com as 4 perguntas do roteiro. Ainda não chegaram."},
     {s:"dele",t:"Perfil profissional no Instagram",d:"O nome alcides.manzoni está livre. Criar a conta já garante o endereço."},
@@ -13,9 +13,9 @@ var SEMANA={
   nos:[
     {s:"pronto",t:"Público-alvo, perfis de pais e quem não é cliente",d:"Validados na reunião de 10/12."},
     {s:"pronto",t:"Logo",d:"Escolhido em 16/12, o selo com o nome no anel e as iniciais no centro, na cor vinho e pedra."},
-    {s:"obra",t:"Conjunto da marca",d:"O selo foi redesenhado em 17/12 com círculos exatos e as iniciais centralizadas. Versões do logo, cores, letras, avatar e guia de uso prontos, em revisão."},
+    {s:"proposta",t:"Conjunto da marca",d:"O selo foi redesenhado em 17/12 com círculos exatos e as iniciais centralizadas. Versões do logo, cores, letras, avatar e guia de uso prontos, pra apresentar ao Alcides."},
     {s:"pronto",t:"Metodologia, pilares e jornada organizados",d:"O que o Alcides mandou em 16/12 está na etapa 5 do mapa, em forma de método, pilares, jornada do aluno e acompanhamento da evolução. Pronto pra repassar com ele."},
-    {s:"obra",t:"História em um parágrafo",d:"Primeira versão escrita em 17/12, a partir do relato da trajetória. Em revisão."},
+    {s:"proposta",t:"História em um parágrafo",d:"Primeira versão pronta, na etapa 3 do mapa, a partir do relato enviado em 16/12. Pro Alcides ler e ajustar."},
     {s:"proposta",t:"Primeira versão do produto",d:"Dois produtos desenhados na etapa 4, o programa de 90 dias e o acompanhamento anual. Em discussão, com nome e preço ainda em definição."},
     {s:"obra",t:"Slides de apresentação do produto",d:"Refeitos em 18/12 para o programa de 90 dias, um slide para cada coisa que a família recebe. Em revisão."}
   ]
@@ -42,15 +42,15 @@ var FASES=[
  ]},
  {n:3,t:"Posicionamento",d:"Como o Alcides quer ser visto por quem chega nele.",aberta:true,ent:[
   {s:"proposta",t:"Frase de posicionamento (quem ele ajuda e com o quê)",nota:"Três caminhos, primeira versão, pro Alcides ler em voz alta e reescrever do jeito dele. A metodologia chegou em 16/12, então já dá pra fechar com o Alcides. Em 10/12 ficou decidido falar de humanas de forma ampla (Geografia, História, Sociologia, Antropologia e Ciência Política), sem prender em Relações Internacionais.",
-   html:'<div class="opcoes"><div class="op"><i>1</i><span>Tutor de humanas para alunos do ensino médio. Ensino a matéria e ensino a estudar, e os pais acompanham cada encontro por relatório.</span></div><div class="op"><i>2</i><span>Ensino alunos do ensino médio a estudar por conta própria, começando pela matéria de humanas em que eles mais travam.</span></div><div class="op"><i>3</i><span>Dei aula para turmas de 40 alunos por 18 anos. Hoje ensino um aluno por vez, e os pais acompanham tudo pela pasta do aluno e por um relatório curto toda semana.</span></div></div>'},
-  {s:"obra",t:"História dele em um parágrafo",nota:"O Alcides apresentou o relato da trajetória em 10/12. O parágrafo sai dele."},
+   html:'<div class="opcoes"><div class="op"><i>1</i><span>Tutor de humanas para alunos do ensino médio. Ensino a matéria e ensino a estudar, e os pais acompanham toda semana por relatório.</span></div><div class="op"><i>2</i><span>Ensino alunos do ensino médio a estudar por conta própria, começando pela matéria de humanas em que eles mais travam.</span></div><div class="op"><i>3</i><span>Dei aula para turmas de 40 alunos por 18 anos. Hoje ensino um aluno por vez, e os pais acompanham tudo pela pasta do aluno e por um relatório curto toda semana.</span></div></div>'},
+  {s:"proposta",t:"História dele em um parágrafo",nota:"O Alcides mandou o relato da trajetória em 16/12. Primeira versão do parágrafo, escrita a partir dele, pro Alcides ler e ajustar do jeito dele.",html:'<div class="opcoes"><div class="op"><i>1</i><span>Escolhi a Geografia em 2000 porque queria entender o mundo por outras lentes. Me formei na Unicamp em 2004, fiz mestrado e doutorado em Geografia e comecei a dar aula em 2007, num colégio tradicional de Campinas. De 2015 a 2022 dei aula no curso de Relações Internacionais da ESAMC, de História a Filosofia, e foi ali que vi o mesmo aluno se repetir. Ele chegava à faculdade sabendo achar qualquer informação, mas sem saber estudar. Decorava o conceito sem ligar um no outro e travava na hora de argumentar. Em 2022 voltei ao ensino médio pra encontrar esse aluno mais cedo, e ali ficou claro que, numa turma cheia, ninguém consegue ensinar cada um a estudar. Em 2024 escolhi atender um aluno por vez. Foram pouco mais de 18 anos de sala de aula e cerca de 1.200 alunos. Hoje ensino a matéria de humanas e o jeito de estudar, com os pais acompanhando de perto.</span></div></div>'},
   {s:"proposta",t:"Diferencial em uma frase (o que ele faz que o professor particular comum não faz)",nota:"Primeira versão, revista em 18/12 com a metodologia que chegou em 16/12. Pra fechar com o Alcides.",
    html:'<div class="opcoes"><div class="op"><i>1</i><span>A aula particular comum explica a matéria da prova. Na minha, o aluno também aprende a estudar, e os pais acompanham tudo pela pasta do aluno e por um relatório curto toda semana.</span></div><div class="op"><i>2</i><span>Não faço o dever pelo aluno e não treino decoreba. Em cada encontro ele lê, pergunta e escreve com as próprias palavras, e os pais acompanham por um relatório curto toda semana.</span></div></div>'},
   {s:"dele",t:"Provas que sustentam (formação, experiência e depoimentos)",nota:"Números da trajetória chegaram em 16/12. Faltam os depoimentos.",
    html:'<div class="duas-col"><div><b>Já existe</b><ul><li>Graduação (bacharelado e licenciatura) em Geografia pela Unicamp, em 2004, e mestrado em 2007</li><li>Doutorado em Geografia, concluído em 2016</li><li>Pouco mais de 18 anos de sala de aula, do fundamental ao ensino superior e cursinho, com cerca de 1.200 alunos</li><li>Sete anos e meio no curso de Relações Internacionais da ESAMC Campinas, com 23 disciplinas diferentes, de História e Sociologia a Ciência Política e Filosofia</li><li>Estudos de Oriente Médio, Islã e Ásia, com cursos de pós-graduação na USP e três anos de língua árabe</li><li>Orientação de trabalhos de conclusão de curso</li></ul></div><div><b>Falta</b><ul><li>Depoimentos de ex-alunos (pedidos a partir de 10/12, por áudio)</li><li>Universidade do doutorado, pra citar junto do título</li><li>Palestras e trabalhos da trajetória</li></ul></div></div>'},
-  {s:"obra",t:"Tom e limites (como ele fala e o que ele não faz)",
+  {s:"proposta",t:"Tom e limites (como ele fala e o que ele não faz)",nota:"Tirado das reuniões e do relato de 16/12. Pra validar com o Alcides.",
    html:'<div class="duas-col"><div><b>Como ele fala</b><ul><li>Em diálogo. Começa por uma notícia e uma pergunta e aprofunda depois</li><li>Com rigor, sem gracinha e sem palavra difícil de pedagogia</li><li>Diz o que pensa e mostra o outro lado</li></ul></div><div><b>O que ele não faz</b><ul><li>Não faz o dever pelo aluno</li><li>Não promete nota nem aprovação</li><li>Não prepara para vestibular específico</li></ul></div></div>'},
-  {s:"obra",t:"Marca e logo",nota:"Logo escolhido em 16/12 e redesenhado em 17/12 com círculos exatos. Versões, cores, letras e guia de uso prontos, em revisão.",marca:true}
+  {s:"proposta",t:"Marca e logo",nota:"Logo escolhido em 16/12 e fechado em 17/12, com círculos exatos. Versões, cores, letras, avatar e guia de uso prontos, pra apresentar ao Alcides.",marca:true}
  ]},
  {n:4,t:"Produto",d:"O que o Alcides vende.",ent:[
   {s:"pronto",t:"Pesquisa de preço de aula particular",nota:"Hora avulsa de humanas entre R$ 40 e R$ 50. Programa com acompanhamento aos pais perto de R$ 160 por hora efetiva. Detalhe na pesquisa da etapa 1."},
@@ -77,14 +77,14 @@ var FASES=[
   {s:"fazer",t:"Lista de contatos"},{s:"fazer",t:"Roteiro da conversa de venda"}]},
  {n:8,t:"Depoimentos",d:"A prova de quem já foi aluno dele.",ent:[
   {s:"dele",t:"Lista de ex-alunos para procurar"},
-  {s:"dele",t:"Depoimentos coletados em texto ou vídeo",nota:"Adiantado. O roteiro de 4 perguntas foi enviado em 09/12 e o Alcides começa a pedir em 10/12, por áudio."}]},
+  {s:"dele",t:"Depoimentos coletados em texto ou vídeo",nota:"O roteiro de 4 perguntas foi enviado em 09/12 e o Alcides pede aos ex-alunos desde 10/12, por áudio. Ainda não chegaram."}]},
  {n:9,t:"Perfil do Instagram",d:"A casa do Alcides na internet.",ent:[
-  {s:"dele",t:"Perfil criado com nome, foto, bio e destaques",nota:"Adiantado em 10/12. O nome alcides.manzoni está livre e o Alcides já cria a conta. Foto, bio e destaques entram depois da marca."},
+  {s:"dele",t:"Perfil criado com nome, foto, bio e destaques",nota:"O nome alcides.manzoni está livre e o Alcides cria a conta. O avatar e a bio já estão prontos na etapa 3."},
   {s:"fazer",t:"Três posts fixados publicados (quem ele é, o que e como ele faz e depoimentos)"}]},
  {n:10,t:"Primeiras pautas e roteiros",d:"Os primeiros conteúdos, saídos da linha editorial.",ent:[
   {s:"fazer",t:"Lista das primeiras pautas"},{s:"fazer",t:"Roteiros prontos para gravar"}]},
  {n:11,t:"Slides de apresentação do produto",d:"O material que o Alcides usa na conversa com os pais.",ent:[
-  {s:"fazer",t:"Apresentação do produto em slides",nota:"Prevista pra reunião de 17 ou 18/12, depois do produto."}]}
+  {s:"obra",t:"Apresentação do produto em slides",nota:"Adiantada. Refeita em 18/12 para o programa de 90 dias, com um slide para cada coisa que a família recebe. Em revisão antes de mostrar ao Alcides."}]}
 ]},
 {n:3,nome:"Validação",estado:"Depois dos primeiros alunos",etapas:[
  {n:12,t:"Primeiros alunos",d:"O produto rodando com aluno de verdade.",ent:[
@@ -96,20 +96,14 @@ var FASES=[
 
 var LOGOS=[
  {id:2,g:"Logo escolhido",arq:"12-selo-nome",nome:"Selo com nome",fonte:"serif",rl:3000/3066,rs:3000/3104,
-  pq:"<b>Selo com nome, o escolhido em 16/12.</b> O nome escrito no anel e as iniciais unidas no centro. Funciona sozinho como carimbo no relatório. Pede tamanho maior pra dar leitura."}
+  pq:"<b>Selo com nome, o escolhido em 16/12.</b> O nome escrito no anel e as iniciais unidas no centro. Nas peças ele assina pequeno, no canto, e deixa o título e a foto aparecerem."}
 ];
 var PALETAS=[
- {id:1,nome:"Tinta e caneta vermelha",bg:"#F5F2EA",cor:"#17233F",ac:"#C2362B",sv:"#E2DED2",tx:"#1B2233",
-  pq:"<b>Tinta e caneta vermelha.</b> O azul da tinta de quem escreve e o vermelho de quem corrige. É a mais sóbria e a que o pai reconhece na hora como coisa de professor."},
- {id:2,nome:"Lousa e giz",bg:"#F3F0E6",cor:"#1E4638",ac:"#D9A92E",sv:"#DCE4DA",tx:"#1C2A24",
-  pq:"<b>Lousa e giz.</b> O verde da lousa e o amarelo do giz. Sala de aula clássica, calma, longe do azul com amarelo forte que os cursinhos e aplicativos usam."},
  {id:3,nome:"Vinho e pedra",bg:"#EEEAE4",cor:"#6A1E2C",ac:"#2B2B2B",sv:"#DDD3CD",tx:"#2A2023",
-  pq:"<b>Vinho e pedra, a escolhida em 10/12.</b> O vinho das capas de tese e da beca de doutor, com cinza de pedra. É a que mais fala com a família de alto padrão que procura um tutor."},
- {id:4,nome:"Jornal e cobalto",bg:"#F7F5F0",cor:"#141414",ac:"#2747D9",sv:"#E4E1DA",tx:"#141414",
-  pq:"<b>Jornal e cobalto.</b> Preto de jornal com um azul só. Combina com a aula que começa pela notícia do dia. É a mais atual das quatro."}
+  pq:"<b>Vinho e pedra, a escolhida em 10/12.</b> O vinho das capas de tese e da beca de doutor, com cinza de pedra. É a que mais fala com a família de alto padrão que procura um tutor."}
 ];
 var TEXTOS={
- bio:"Tutor de humanas no ensino médio\nDoutor em Geografia, 18 anos de sala de aula\nSeu filho aprende a estudar e você acompanha cada encontro",
+ bio:"Tutor de humanas no ensino médio\nDoutor em Geografia, 18 anos de sala de aula\nSeu filho aprende a estudar e você acompanha toda semana",
  fx1:"Por que deixei a sala de aula para ensinar um aluno por vez",
  fx2:"Como funciona a tutoria, do primeiro encontro ao relatório para os pais",
  fx3:"O que ex-alunos de sala de aula dizem das minhas aulas"
