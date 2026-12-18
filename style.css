@@ -231,3 +231,8 @@ h2{font-size:26px;letter-spacing:-.015em;font-weight:700}
   .post .lg{display:none}
   .post p{margin-top:16px}
 }
+.ref-fotos{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;max-width:780px}
+.ref-fotos figure{margin:0;border:1px solid var(--linha);border-radius:12px;overflow:hidden;background:var(--fundo)}
+.ref-fotos img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+.ref-fotos figcaption{font-size:13px;padding:8px 10px;line-height:1.35}
+@media (max-width:640px){.ref-fotos{grid-template-columns:repeat(2,1fr)}}
